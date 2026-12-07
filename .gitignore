@@ -1,0 +1,14 @@
+# Local endpoint configs containing API keys
+endpoints.json
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
