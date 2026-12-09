@@ -92,7 +92,9 @@ python check_endpoints.py --config endpoints.json --timeout 15 --prompt "Reply w
 
 ---
 
-## 6. 参与贡献 & 开源协议
+## 6. 渠道更新通知 & 参与贡献
+
+- **Telegram 更新频道（免费额度变动提醒 & AI 编程工具实测）**：[https://t.me/tianshu_ai_hub](https://t.me/tianshu_ai_hub)
 
 欢迎提交 Issue 或 Pull Request 来：
 - 补充新的长期/每日免费 AI API 渠道；
